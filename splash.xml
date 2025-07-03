@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <formatVersion>7</formatVersion>
+    <!-- We do not re-use "theme-variables.xml" because it generates "ERROR" logs (although it works). -->
+    <variables ifSubset="color-scheme:dark">
+        <splashProgressbarColor>E0E0E0</splashProgressbarColor>
+    </variables>
+    <variables ifSubset="color-scheme:light">
+        <splashProgressbarColor>E0E0E0</splashProgressbarColor>
+    </variables>
+    <view name="splash">
+        <splash name="splash">
+            <backgroundColor>#FF0000</backgroundColor>
+        </splash>
+        <image name="background">
+            <origin>0.5 0.5</origin>
+            <pos>0.5 0.5</pos>
+            <minSize>1 1</minSize>
+            <saturation>100</saturation>
+            <path>./_inc/other/splash-background.png</path>
+        </image>
+        <image name="progressbar">
+            <origin>0.5 0.99</origin>
+            <pos>0.5 0.99</pos>
+            <color>${splashProgressbarColor}30</color>
+            <colorEnd>${splashProgressbarColor}30</colorEnd>
+        </image>
+        <image name="progressbar:active">
+            <color>${splashProgressbarColor}</color>
+            <colorEnd>${splashProgressbarColor}</colorEnd>
+        </image>
+        <text name="label">
+            <origin>0.5 0.94</origin>
+            <pos>0.5 0.94</pos>
+            <alignment>center</alignment>
+            <fontPath>./_inc/fonts/Oxygen-Regular.ttf</fontPath>
+            <fontSize>0.03</fontSize>
+            <color>${splashProgressbarColor}</color>
+            <forceUppercase>true</forceUppercase>
+        </text>
+    </view>
+</theme>

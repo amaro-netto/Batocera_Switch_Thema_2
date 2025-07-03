@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- This component defines the style for status indicators (battery, time, network).
+
+It should be visible from all views and z-rendered above the bottom bar.
+-->
+<theme>
+    <formatVersion>7</formatVersion>
+    <view name="screen">
+        <controllerActivity name="controllerActivity">
+            <visible>true</visible>
+        </controllerActivity>
+        <batteryIndicator name="batteryIndicator">
+            <visible>false</visible>
+        </batteryIndicator>
+        <text name="clock">
+            <pos>1 1</pos>
+        </text>
+    </view>
+    <view name="system, basic, detailed, grid">
+        <stackpanel name="status-indicators" extra="true">
+            <h>0.022</h>
+            <w>1</w>
+            <pos>0.870 0.04</pos>
+            <separator>0.012</separator>
+            <zIndex>100</zIndex>
+            <orientation>horizontal</orientation>
+            <clock name="status-clock" extra="true">
+                <color>${helpTextColor}</color>
+                <fontSize>0.022</fontSize>
+                <lineSpacing>1</lineSpacing>
+                <fontPath>./_inc/fonts/Oxygen-Regular.ttf</fontPath>
+            </clock>
+            <networkIcon name="status-network-icon" extra="true">
+                <maxSize>1 1</maxSize>
+                <color>${helpIconColor}</color>
+                <networkIcon>./_inc/icons/network-icon-on.svg</networkIcon>
+                <planemodeIcon>./_inc/icons/network-icon-off.svg</planemodeIcon>
+            </networkIcon>
+            <batteryText name="status-battery-text" extra="true">
+                <color>${helpTextColor}</color>
+                <fontSize>0.022</fontSize>
+                <lineSpacing>1</lineSpacing>
+                <fontPath>./_inc/fonts/Oxygen-Regular.ttf</fontPath>
+            </batteryText>
+            <batteryIcon name="status-battery-icon" extra="true">
+                <maxSize>1 1</maxSize>
+                <color>${helpIconColor}</color>
+                <full>./_inc/icons/battery-icon-100.svg</full>
+                <at75>./_inc/icons/battery-icon-75.svg</at75>
+                <at50>./_inc/icons/battery-icon-50.svg</at50>
+                <at25>./_inc/icons/battery-icon-25.svg</at25>
+                <empty>./_inc/icons/battery-icon-0.svg</empty>
+                <incharge>./_inc/icons/battery-icon-charging.svg</incharge>
+            </batteryIcon>
+        </stackpanel>
+        <image name="user-profile-image" extra="true">
+            <origin>0 0</origin>
+            <pos>0.03 0.03</pos> <maxSize>0.08 0.08</maxSize> <path>./_inc/images/user-icon.png</path> <roundCorners>0.5</roundCorners> <zIndex>100</zIndex> </image>
+    </view>
+</theme>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <formatVersion>7</formatVersion>
+    <view name="system">
+        <image name="logo">
+            <path>./_inc/logos/${system.theme}.png</path> <origin>0.5 0.5</origin>
+            <linearSmooth>true</linearSmooth>
+            </image>
+
+        <carousel name="systemcarousel">
+            <type>horizontal</type>
+            <pos>0 0.3</pos> <size>1 .4</size> <color>00000000</color> <logoScale>1</logoScale> <logoSize>0.2106 0.3573</logoSize> <maxLogoCount>3.5</maxLogoCount> <minLogoOpacity>0.5</minLogoOpacity> <systemInfoDelay>0</systemInfoDelay>
+            <defaultTransition>instant</defaultTransition>
+            
+            </carousel>
+
+        <text name="system_name_1" extra="true">
+            <text>${system.fullName}</text>
+            <forceUppercase>0</forceUppercase>
+            <size>0.743 0.031</size> <pos>0.063 0.235</pos> <origin>0 0</origin>
+            <fontSize>0.04</fontSize>
+            <alignment>left</alignment>
+            <fontPath>${mainFont}</fontPath> <color>${systemColor}FF</color> </text>
+
+        <image name="arrowblock" extra="true">
+            <pos>0.03 0.22</pos>
+            <path>./assets/arrow_block.svg</path>
+            <size>0.023 0.047</size> <color>${systemColor}FF</color> </image>
+
+        <image name="system-info-panel" visible="false"></image>
+        <image name="system-controller" visible="false"></image>
+        <text name="system-name" visible="false"></text>
+        <text name="system-manufacturer" visible="false"></text>
+        <text name="system-year-type" visible="false"></text>
+        <text name="systemInfo" visible="false"></text>
+        <text name="system-description" visible="false"></text>
+
+    </view>
+</theme>
