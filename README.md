@@ -2,12 +2,14 @@
 # 🎮 Batocera Switch Thema 2
 ![Made with](https://img.shields.io/badge/Made%20with-Batocera%20Theme-blue)
 ![Editor](https://img.shields.io/badge/Editor-VSCode-blueviolet?logo=visualstudiocode)
-![Languages](https://img.shields.io/badge/Languages-XML%2C%20SVG%2C%20PNG-lightgrey)
-
+![EDITOR DE IMAGEM-PHOTOSHOP](https://img.shields.io/badge/EDITOR%20DE%20IMAGEM-PHOTOSHOP-31A8FF.svg?logo=adobephotoshop&logoColor=white)
+![EDITOR DE VETOR-ILLUSTRATOR](https://img.shields.io/badge/EDITOR%20DE%20VETOR-ILLUSTRATOR-FF9A00.svg?logo=adobeillustrator&logoColor=white)
+![FORMATO DE DADOS-XML](https://img.shields.io/badge/FORMATO%20DE%20DADOS-XML-00599C.svg?logo=xml&logoColor=white)
+![FORMATO DE IMAGEM-SVG](https://img.shields.io/badge/FORMATO%20DE%20IMAGEM-SVG-FF9900.svg?logo=svg&logoColor=white)
+![FORMATO DE IMAGEM-PNG](https://img.shields.io/badge/FORMATO%20DE%20IMAGEM-PNG-FF0000.svg?logo=png&logoColor=white)
 ![GitHub repo size](https://img.shields.io/github/repo-size/amaro-netto/Batocera_Switch_Thema_2)
-![GitHub stars](https://img.shields.io/github/stars/amaro-netto/Batocera_Switch_Thema_2?style=social)
-![GitHub license](https://img.shields.io/github/license/amaro-netto/Batocera_Switch_Thema_2)
-![GitHub last commit](https://img.shields.io/github/last-commit/amaro-netto/Batocera_Switch_Thema_2)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
+
 
 Um tema customizado para Batocera com visual inspirado no Nintendo Switch, incluindo ícones personalizados para consoles como Playstation e Xbox, além de uma interface moderna e limpa, ideal para quem deseja uma experiência visual única no seu sistema de emulação.
 
