@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <theme>
     <formatVersion>7</formatVersion>
-    <!-- We do not re-use "theme-variables.xml" because it generates "ERROR" logs (although it works). -->
     <variables ifSubset="color-scheme:dark">
         <splashProgressbarColor>E0E0E0</splashProgressbarColor>
     </variables>
