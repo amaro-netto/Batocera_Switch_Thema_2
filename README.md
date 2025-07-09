@@ -65,6 +65,7 @@ Um tema customizado para Batocera com visual inspirado no Nintendo Switch, inclu
 ## 🙌 Créditos
 
 Desenvolvido por **Amaro Netto**.
+
 Based on:   Iconic (ES-DE version) by Siddy212 e Switch by Lilbud
 
 Fontes, ícones e referências visuais adaptados respeitando os termos das licenças abertas.
