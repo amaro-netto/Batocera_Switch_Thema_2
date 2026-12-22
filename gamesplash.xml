@@ -30,67 +30,140 @@
             <colorEnd>${bg2Color}</colorEnd>
             <gradientType>vertical</gradientType>
         </image>
+        <!-- ===== Estilo "Cinema" =====
+             Ordem de desenho do splash no Batocera: extras com zIndex < 5 ficam
+             ATRÁS do fundo; 5 a 9 ficam na frente do fundo; 10+ por cima da barra. -->
         <image name="s2-gs-art" extra="true">
             <origin>0.5 0.5</origin>
             <pos>0.5 0.5</pos>
             <minSize>1 1</minSize>
             <path>firstfile({game:fanart}, {game:image}, {game:thumbnail})</path>
-            <opacity>0.45</opacity>
-            <zIndex>1</zIndex>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>5</zIndex>
         </image>
-        <image name="s2-gs-shade" extra="true">
+        <image name="s2-gs-shade-l" extra="true">
+            <pos>0 0</pos>
+            <size>0.78 1</size>
+            <path>${themePath}/_inc/ui/shade-right.png</path>
+            <flipX>true</flipX>
+            <color>${bgColor}</color>
+            <opacity>0.97</opacity>
+            <zIndex>6</zIndex>
+        </image>
+        <image name="s2-gs-shade-b" extra="true">
             <pos>0 0</pos>
             <size>1 1</size>
             <path>${themePath}/_inc/ui/shade-bottom.png</path>
-            <zIndex>2</zIndex>
-        </image>
-
-        <!-- Capa do jogo no bloco com moldura -->
-        <image name="s2-gs-card" extra="true">
-            <pos>${rowX} ${rowY}</pos>
-            <size>${tileW} ${tileH}</size>
-            <path>${themePath}/_inc/ui/tile-card.png</path>
-            <color>${cardColor}</color>
-            <zIndex>5</zIndex>
-        </image>
-        <image name="s2-gs-cover" extra="true">
-            <origin>0.5 0.5</origin>
-            <pos>${rowFrameX} ${rowFrameY}</pos>
-            <maxSize>${tileW} ${tileH}</maxSize>
-            <path>firstfile({game:thumbnail}, {game:image})</path>
-            <roundCorners>0.06</roundCorners>
             <zIndex>6</zIndex>
         </image>
-        <image name="s2-gs-frame" extra="true">
-            <origin>0.5 0.5</origin>
-            <pos>${rowFrameX} ${rowFrameY}</pos>
-            <size>${rowFrameW} ${rowFrameH}</size>
-            <path>${themePath}/_inc/ui/tile-frame.png</path>
-            <color>${accentColor}</color>
-            <zIndex>7</zIndex>
-            <storyboard>
-                <animation property="opacity" from="1" to="0.45" duration="900" mode="easeInOut" autoreverse="true" repeat="forever" />
-            </storyboard>
-        </image>
 
-        <text name="s2-gs-title" extra="true">
-            <pos>${rowX} 0.65</pos>
-            <size>0.6 0.07</size>
-            <text>{game:name}</text>
-            <fontPath>${themePath}/_inc/fonts/Nunito-ExtraBold.ttf</fontPath>
-            <fontSize>0.05</fontSize>
-            <color>FFFFFF</color>
-            <alignment>left</alignment>
-            <zIndex>8</zIndex>
-        </text>
-        <text name="s2-gs-system" extra="true">
-            <pos>${rowX} 0.72</pos>
-            <size>0.6 0.04</size>
-            <text>{game:systemName}</text>
+        <text name="s2-gs-kicker" extra="true">
+            <pos>0.0625 0.31</pos>
+            <size>0.5 0.04</size>
+            <text>${s2.starting}</text>
+            <forceUppercase>true</forceUppercase>
             <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
             <fontSize>0.028</fontSize>
             <color>${accentColor}</color>
             <alignment>left</alignment>
+            <zIndex>8</zIndex>
+        </text>
+        <text name="s2-gs-title" extra="true">
+            <pos>0.06 0.35</pos>
+            <size>0.62 0.17</size>
+            <text>{game:name}</text>
+            <fontPath>${themePath}/_inc/fonts/Nunito-ExtraBold.ttf</fontPath>
+            <fontSize>0.072</fontSize>
+            <lineSpacing>1.05</lineSpacing>
+            <color>FFFFFF</color>
+            <alignment>left</alignment>
+            <verticalAlignment>bottom</verticalAlignment>
+            <zIndex>8</zIndex>
+        </text>
+
+        <!-- Sistema · gênero · jogadores -->
+        <stackpanel name="s2-gs-info" extra="true">
+            <pos>0.0625 0.535</pos>
+            <size>0.62 0.045</size>
+            <orientation>horizontal</orientation>
+            <separator>0.012</separator>
+            <zIndex>8</zIndex>
+            <text name="s2-gs-sys" extra="true">
+                <text>{game:systemName}</text>
+                <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
+                <fontSize>0.032</fontSize>
+                <color>DCDDE2</color>
+            </text>
+            <text name="s2-gs-genre" extra="true">
+                <text>·  {game:genre}</text>
+                <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
+                <fontSize>0.032</fontSize>
+                <color>DCDDE2</color>
+                <visible>!empty({game:genre})</visible>
+            </text>
+            <text name="s2-gs-players" extra="true">
+                <text>·  {game:players} ${s2.player}</text>
+                <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
+                <fontSize>0.032</fontSize>
+                <color>DCDDE2</color>
+                <visible>!empty({game:players})</visible>
+            </text>
+        </stackpanel>
+
+        <!-- Selos -->
+        <stackpanel name="s2-gs-badges" extra="true">
+            <pos>0.0625 0.595</pos>
+            <size>0.3 0.045</size>
+            <orientation>horizontal</orientation>
+            <separator>0.014</separator>
+            <zIndex>8</zIndex>
+            <image name="s2-gs-b-cheevos" extra="true">
+                <maxSize>1 1</maxSize>
+                <path>${themePath}/_inc/icons/s2/trophy.svg</path>
+                <color>FFC400</color>
+                <visible>{game:cheevos}</visible>
+            </image>
+            <image name="s2-gs-b-fav" extra="true">
+                <maxSize>1 1</maxSize>
+                <path>${themePath}/_inc/icons/s2/favorite.svg</path>
+                <color>FF3C50</color>
+                <visible>{game:favorite}</visible>
+            </image>
+            <image name="s2-gs-b-manual" extra="true">
+                <maxSize>1 1</maxSize>
+                <path>${themePath}/_inc/icons/s2/manual.svg</path>
+                <color>FFFFFF</color>
+                <visible>{game:hasManual}</visible>
+            </image>
+            <image name="s2-gs-b-save" extra="true">
+                <maxSize>1 1</maxSize>
+                <path>${themePath}/_inc/icons/s2/savestate.svg</path>
+                <color>FFFFFF</color>
+                <visible>{game:hasSaveState}</visible>
+            </image>
+        </stackpanel>
+
+        <!-- Capa pequena no canto -->
+        <image name="s2-gs-cover" extra="true">
+            <origin>0 1</origin>
+            <pos>0.0625 0.92</pos>
+            <maxSize>0.15 0.25</maxSize>
+            <path>firstfile({game:thumbnail}, {game:image})</path>
+            <roundCorners>0.08</roundCorners>
+            <linearSmooth>true</linearSmooth>
+            <zIndex>8</zIndex>
+        </image>
+
+        <!-- Assinatura de autoria (Lei 9.609/1998) -->
+        <text name="s2-gs-credit" extra="true">
+            <origin>1 1</origin>
+            <pos>0.97 0.975</pos>
+            <size>0.5 0.03</size>
+            <text>New Switch 2 · ${s2.by}</text>
+            <fontPath>${themePath}/_inc/fonts/Nunito-Regular.ttf</fontPath>
+            <fontSize>0.018</fontSize>
+            <color>DCDDE2</color>
+            <alignment>right</alignment>
             <zIndex>8</zIndex>
         </text>
 
@@ -128,8 +201,8 @@
         <text name="s2-gs-hk-6" extra="true" ifSubset="hotkey-guide:yes"><pos>0.625 0.64</pos><text>${s2.hk.lr}</text></text>
 
         <image name="progressbar">
-            <pos>${rowX} 0.86</pos>
-            <size>0.88 0.006</size>
+            <pos>0.25 0.88</pos>
+            <size>0.36 0.007</size>
             <path>${themePath}/_inc/ui/pill.png</path>
             <color>FFFFFF40</color>
             <colorEnd>FFFFFF40</colorEnd>
@@ -140,8 +213,8 @@
             <colorEnd>${accentColor}</colorEnd>
         </image>
         <text name="label">
-            <pos>${rowX} 0.8</pos>
-            <size>0.6 0.04</size>
+            <pos>0.25 0.83</pos>
+            <size>0.36 0.04</size>
             <alignment>left</alignment>
             <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
             <fontSize>0.026</fontSize>
