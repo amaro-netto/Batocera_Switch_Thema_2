@@ -33,7 +33,7 @@
         <s2.yes>Yes</s2.yes>
         <s2.no>No</s2.no>
         <s2.sysdesc>Show system description</s2.sysdesc>
-        <s2.shortcuts>Show round shortcut buttons</s2.shortcuts>
+        <s2.shortcuts>Show system statistics (round buttons)</s2.shortcuts>
         <s2.animbg>Animated background</s2.animbg>
         <s2.anim>Animated transitions</s2.anim>
         <s2.navsound>Navigation sounds</s2.navsound>
@@ -99,7 +99,7 @@
         <s2.yes>Sim</s2.yes>
         <s2.no>Não</s2.no>
         <s2.sysdesc>Mostrar descrição do sistema</s2.sysdesc>
-        <s2.shortcuts>Mostrar botões redondos de atalho</s2.shortcuts>
+        <s2.shortcuts>Mostrar estatísticas do sistema (botões redondos)</s2.shortcuts>
         <s2.animbg>Fundo animado</s2.animbg>
         <s2.anim>Transições animadas</s2.anim>
         <s2.navsound>Sons de navegação</s2.navsound>
@@ -165,7 +165,7 @@
         <s2.yes>Sí</s2.yes>
         <s2.no>No</s2.no>
         <s2.sysdesc>Mostrar descripción del sistema</s2.sysdesc>
-        <s2.shortcuts>Mostrar botones redondos</s2.shortcuts>
+        <s2.shortcuts>Mostrar estadísticas del sistema (botones redondos)</s2.shortcuts>
         <s2.animbg>Fondo animado</s2.animbg>
         <s2.anim>Transiciones animadas</s2.anim>
         <s2.navsound>Sonidos de navegación</s2.navsound>
