@@ -49,9 +49,12 @@
             <zIndex>40</zIndex>
             <itemTemplate>
                 <container>
+                    <!-- Cartão de fundo só nos consoles; coleções (todos os jogos,
+                         favoritos etc.) mostram apenas o ícone delas, sem cartão -->
                     <image name="tile-card" pos="0.5 0.5" origin="0.5 0.5" size="1 1">
                         <path>${themePath}/_inc/ui/tile-card.png</path>
                         <color>${cardColor}</color>
+                        <visible>!{system:collection}</visible>
                     </image>
                     <image name="tile-art" pos="0.5 0.5" origin="0.5 0.5" size="1 1" linearSmooth="true">
                         <path>{system:logo}</path>
