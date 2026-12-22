@@ -109,6 +109,7 @@
     <customView name="s2library" displayName="${s2.viewlibrary}" />
     <customView name="s2hero" displayName="${s2.viewhero}" />
     <customView name="s2fullgrid" displayName="${s2.viewfull}" />
+    <customView name="s2classic" displayName="${s2.viewclassic}" />
 
     <!-- ============ LISTA DE JOGOS (aparecem com SELECT dentro de um sistema) ============ -->
     <subset name="tile-image" displayName="${s2.tileimage}" appliesTo="s2home, s2library, s2hero, s2fullgrid, gamecarousel, grid">
@@ -121,7 +122,7 @@
         <include name="cartridge" displayName="cartridge" />
     </subset>
 
-    <subset name="game-info" displayName="${s2.gameinfo}" appliesTo="s2home, s2library, s2hero, detailed, basic, gamecarousel, grid">
+    <subset name="game-info" displayName="${s2.gameinfo}" appliesTo="s2classic, s2home, s2library, s2hero, detailed, basic, gamecarousel, grid">
         <include name="yes" displayName="${s2.yes}" />
         <include name="no" displayName="${s2.no}" />
     </subset>
@@ -131,25 +132,25 @@
         <include name="no" displayName="${s2.no}" />
     </subset>
 
-    <subset name="game-video" displayName="${s2.gamevideo}" appliesTo="s2home, s2library, s2hero, detailed, gamecarousel, grid">
+    <subset name="game-video" displayName="${s2.gamevideo}" appliesTo="s2classic, s2home, s2library, s2hero, detailed, gamecarousel, grid">
         <include name="window" displayName="${s2.videowindow}" />
         <include name="background" displayName="${s2.videobg}" />
         <include name="off" displayName="${s2.videooff}" />
     </subset>
 
-    <subset name="video-audio" displayName="${s2.videoaudio}" appliesTo="s2home, s2library, s2hero, detailed, gamecarousel, grid">
+    <subset name="video-audio" displayName="${s2.videoaudio}" appliesTo="s2classic, s2home, s2library, s2hero, detailed, gamecarousel, grid">
         <include name="false" displayName="${s2.no}" />
         <include name="true" displayName="${s2.yes}" />
     </subset>
 
-    <subset name="video-delay" displayName="${s2.videodelay}" appliesTo="s2home, s2library, s2hero, detailed, gamecarousel, grid">
+    <subset name="video-delay" displayName="${s2.videodelay}" appliesTo="s2classic, s2home, s2library, s2hero, detailed, gamecarousel, grid">
         <include name="1" displayName="1s" />
         <include name="0.5" displayName="0.5s" />
         <include name="2" displayName="2s" />
         <include name="3" displayName="3s" />
     </subset>
 
-    <subset name="list-bg" displayName="${s2.listbg}" appliesTo="s2home, s2library, s2hero, s2fullgrid, detailed, basic, gamecarousel, grid">
+    <subset name="list-bg" displayName="${s2.listbg}" appliesTo="s2classic, s2home, s2library, s2hero, s2fullgrid, detailed, basic, gamecarousel, grid">
         <include name="plain" displayName="${s2.plain}" />
         <include name="fanart" displayName="fanart" />
     </subset>
