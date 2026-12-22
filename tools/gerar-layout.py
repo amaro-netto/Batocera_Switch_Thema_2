@@ -32,7 +32,7 @@ LIB_COLS = {"16-9": 6, "16-10": 6, "4-3": 5, "3-2": 5, "21-9": 8, "5-3": 6, "5-4
 ROW_X = 0.06      # borda esquerda do bloco selecionado
 ROW_Y = 0.30      # topo da fileira de blocos (Home)
 TILE = 0.30       # altura do bloco (fração da altura da tela)
-GAP = 0.012       # espaço entre blocos (fração da largura)
+GAP = 0.022       # espaço entre blocos (fração da largura)
 COUNT = 13        # blocos desenhados por vez (precisa cobrir a tela inteira)
 
 HERO_Y = 0.69     # fileira menor da view Destaque
@@ -51,11 +51,11 @@ def block(name, r):
     tw = r * TILE
     pitch = tw + GAP
     car_w = COUNT * pitch
-    frame_h = TILE + 0.034
+    frame_h = TILE + 0.022
     hw = r * HERO_TILE
     hpitch = hw + GAP * 0.8
     hcar_w = COUNT * hpitch
-    hframe_h = HERO_TILE + 0.026
+    hframe_h = HERO_TILE + 0.016
     sw = r * SHORTCUT
     total = 6 * sw + 5 * SHORTCUT_GAP
     sx0 = 0.5 - total / 2 + sw / 2

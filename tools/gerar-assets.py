@@ -100,7 +100,7 @@ def glow_background(path):
 # ---- Peças de interface -------------------------------------------------
 Image.new("RGBA", (8, 8), (255, 255, 255, 255)).save(os.path.join(UI, "pixel.png"))
 rounded((512, 512), 64, path=os.path.join(UI, "tile-card.png"))
-rounded((560, 560), 84, outline_w=16, path=os.path.join(UI, "tile-frame.png"))
+rounded((560, 560), 84, outline_w=12, path=os.path.join(UI, "tile-frame.png"))
 rounded((48, 48), 12, path=os.path.join(UI, "ninepatch-card.png"))
 rounded((48, 48), 14, outline_w=5, path=os.path.join(UI, "ninepatch-frame.png"))
 rounded((640, 96), 48, path=os.path.join(UI, "pill.png"))
