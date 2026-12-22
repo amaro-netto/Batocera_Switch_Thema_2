@@ -66,7 +66,7 @@ def block(name, r):
         "rowLogoSizeRel": tw / car_w, "rowLogoPosRel": ROW_X / car_w,
         "rowFrameW": r * frame_h, "rowFrameH": frame_h,
         "rowFrameX": ROW_X + tw / 2, "rowFrameY": ROW_Y + TILE / 2,
-        "rowTitleY": ROW_Y - 0.062,
+        "rowTitleY": ROW_Y - 0.078,
         "rowInfoY": ROW_Y + TILE + 0.03,
         # fileira menor (view Destaque)
         "heroY": HERO_Y, "heroTileW": hw, "heroTileH": HERO_TILE,

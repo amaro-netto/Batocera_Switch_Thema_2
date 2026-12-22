@@ -78,7 +78,18 @@
     </view>
 
     <!-- "Home (Switch 2)": mesma base, registrada como view própria -->
-    <customView name="s2home" inherits="gamecarousel" displayName="${s2.viewhome}" />
+    <!--
+      ATENÇÃO: o Batocera só mede logoSize/logoPos relativo ao carrossel quando a
+      view se chama exatamente "gamecarousel". Numa customView (s2home, s2hero)
+      os mesmos valores passam a ser relativos à TELA. Por isso cada customView
+      repete logoSize/logoPos com as medidas de tela.
+    -->
+    <customView name="s2home" inherits="gamecarousel" displayName="${s2.viewhome}">
+        <gamecarousel name="gamecarousel">
+            <logoSize>${tileW} ${tileH}</logoSize>
+            <logoPos>${rowX} 0</logoPos>
+        </gamecarousel>
+    </customView>
 
     <!-- ================= DESTAQUE ================= -->
     <!-- Arte grande do jogo no fundo e fileira menor embaixo -->
@@ -86,8 +97,8 @@
         <gamecarousel name="gamecarousel">
             <pos>0 ${heroY}</pos>
             <size>${heroCarouselW} ${heroTileH}</size>
-            <logoSize>${heroLogoSizeRel} 1</logoSize>
-            <logoPos>${heroLogoPosRel} 0</logoPos>
+            <logoSize>${heroTileW} ${heroTileH}</logoSize>
+            <logoPos>${rowX} 0</logoPos>
         </gamecarousel>
         <image name="s2-frame" extra="static">
             <pos>${heroFrameX} ${heroFrameY}</pos>

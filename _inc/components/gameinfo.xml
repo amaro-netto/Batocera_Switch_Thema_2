@@ -19,6 +19,10 @@
 <theme>
     <formatVersion>7</formatVersion>
     <view name="gamecarousel, grid">
+        <!-- Cabeçalho nativo (nome/logo do sistema no topo): o tema usa o próprio -->
+        <image name="logo" visible="false" />
+        <text name="logoText" visible="false" />
+
         <!-- Nome do jogo selecionado (acima do bloco, na cor de destaque) -->
         <text name="s2-gametitle" extra="true">
             <pos>${rowX} ${rowTitleY}</pos>
@@ -120,8 +124,8 @@
             <origin>1 0</origin>
             <pos>0.94 ${rowInfoY}</pos>
             <size>0.14 0.03</size>
-            <filledPath>${themePath}/_inc/icons/filled_rating.svg</filledPath>
-            <unfilledPath>${themePath}/_inc/icons/unfilled_rating.svg</unfilledPath>
+            <filledPath>${themePath}/_inc/icons/s2/star.svg</filledPath>
+            <unfilledPath>${themePath}/_inc/icons/s2/star.svg</unfilledPath>
             <color>${accentColor}</color>
             <unfilledColor>${lineColor}</unfilledColor>
             <horizontalAlignment>right</horizontalAlignment>
