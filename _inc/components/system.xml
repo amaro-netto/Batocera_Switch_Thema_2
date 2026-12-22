@@ -85,8 +85,8 @@
             </storyboard>
         </image>
 
-        <!-- Nome do sistema acima do bloco -->
-        <text name="s2-title" extra="true">
+        <!-- Nome do sistema acima do bloco: desativado (o bloco já mostra o nome) -->
+        <text name="s2-title" extra="true" visible="false">
             <pos>${rowX} ${rowTitleY}</pos>
             <size>0.7 0.055</size>
             <text>${system.fullName}</text>
@@ -125,7 +125,7 @@
         <!-- Descrição (preenchida por _inc/systems/<sistema>.xml quando existir) -->
         <text name="s2-sysdesc" extra="true" ifSubset="system-description:yes">
             <pos>${rowX} 0.675</pos>
-            <size>0.88 0.105</size>
+            <size>0.88 0.07</size>
             <text> </text>
             <fontPath>${themePath}/_inc/fonts/Nunito-Regular.ttf</fontPath>
             <fontSize>0.024</fontSize>
@@ -139,7 +139,8 @@
             <zIndex>50</zIndex>
         </text>
 
-        <!-- Botões redondos de atalho (decorativos, como na Home do Switch 2) -->
+        <!-- Atalhos redondos: estatísticas do sistema selecionado
+             1 jogos · 2 favoritos · 3 jogos já jogados · 4 partidas · 5 tempo de jogo · 6 última vez -->
         <image name="s2-sc1-bg, s2-sc2-bg, s2-sc3-bg, s2-sc4-bg, s2-sc5-bg, s2-sc6-bg" extra="static" ifSubset="shortcuts:yes">
             <origin>0.5 0.5</origin>
             <size>${shortcutW} ${shortcutH}</size>
@@ -153,18 +154,33 @@
             <color>${textColor}</color>
             <zIndex>51</zIndex>
         </image>
-        <image name="s2-sc1-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut1X} 0.835</pos></image>
-        <image name="s2-sc2-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut2X} 0.835</pos></image>
-        <image name="s2-sc3-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut3X} 0.835</pos></image>
-        <image name="s2-sc4-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut4X} 0.835</pos></image>
-        <image name="s2-sc5-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut5X} 0.835</pos></image>
-        <image name="s2-sc6-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut6X} 0.835</pos></image>
-        <image name="s2-sc1" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut1X} 0.835</pos><path>${themePath}/_inc/icons/s2/news.svg</path><color>FF3C50</color></image>
-        <image name="s2-sc2" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut2X} 0.835</pos><path>${themePath}/_inc/icons/s2/shop.svg</path><color>FF8A00</color></image>
-        <image name="s2-sc3" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut3X} 0.835</pos><path>${themePath}/_inc/icons/s2/album.svg</path><color>00A8F0</color></image>
-        <image name="s2-sc4" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut4X} 0.835</pos><path>${themePath}/_inc/icons/s2/controller.svg</path></image>
-        <image name="s2-sc5" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut5X} 0.835</pos><path>${themePath}/_inc/icons/s2/settings.svg</path></image>
-        <image name="s2-sc6" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut6X} 0.835</pos><path>${themePath}/_inc/icons/s2/power.svg</path></image>
+        <text name="s2-sc1-val, s2-sc2-val, s2-sc3-val, s2-sc4-val, s2-sc5-val, s2-sc6-val" extra="true" ifSubset="shortcuts:yes">
+            <origin>0.5 0</origin>
+            <size>0.11 0.032</size>
+            <fontPath>${themePath}/_inc/fonts/Nunito-ExtraBold.ttf</fontPath>
+            <fontSize>0.022</fontSize>
+            <color>${text2Color}</color>
+            <alignment>center</alignment>
+            <zIndex>51</zIndex>
+        </text>
+        <image name="s2-sc1-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut1X} 0.8</pos></image>
+        <image name="s2-sc2-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut2X} 0.8</pos></image>
+        <image name="s2-sc3-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut3X} 0.8</pos></image>
+        <image name="s2-sc4-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut4X} 0.8</pos></image>
+        <image name="s2-sc5-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut5X} 0.8</pos></image>
+        <image name="s2-sc6-bg" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut6X} 0.8</pos></image>
+        <image name="s2-sc1" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut1X} 0.8</pos><path>${themePath}/_inc/icons/s2/controller.svg</path><color>${accentColor}</color></image>
+        <image name="s2-sc2" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut2X} 0.8</pos><path>${themePath}/_inc/icons/s2/favorite.svg</path><color>FF3C50</color></image>
+        <image name="s2-sc3" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut3X} 0.8</pos><path>${themePath}/_inc/icons/s2/play.svg</path><color>3CDC64</color></image>
+        <image name="s2-sc4" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut4X} 0.8</pos><path>${themePath}/_inc/icons/s2/stats.svg</path><color>FF8A00</color></image>
+        <image name="s2-sc5" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut5X} 0.8</pos><path>${themePath}/_inc/icons/s2/time.svg</path><color>00A8F0</color></image>
+        <image name="s2-sc6" extra="static" ifSubset="shortcuts:yes"><pos>${shortcut6X} 0.8</pos><path>${themePath}/_inc/icons/s2/calendar.svg</path><color>${textColor}</color></image>
+        <text name="s2-sc1-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut1X} 0.847</pos><text>{system:total}</text></text>
+        <text name="s2-sc2-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut2X} 0.847</pos><text>{system:favorites}</text></text>
+        <text name="s2-sc3-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut3X} 0.847</pos><text>{system:gamesPlayed}</text></text>
+        <text name="s2-sc4-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut4X} 0.847</pos><text>{system:played}</text></text>
+        <text name="s2-sc5-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut5X} 0.847</pos><text>{system:gameTime}</text></text>
+        <text name="s2-sc6-val" extra="true" ifSubset="shortcuts:yes"><pos>${shortcut6X} 0.847</pos><text>{system:lastPlayedDate}</text></text>
 
         <!-- Elementos nativos que não usamos -->
         <image name="system-info-panel" visible="false" />
