@@ -17,6 +17,10 @@
     <formatVersion>7</formatVersion>
 
     <view name="basic, detailed">
+        <!-- Cabeçalho nativo (nome/logo do sistema no topo): o tema usa o próprio -->
+        <image name="logo" visible="false" />
+        <text name="logoText" visible="false" />
+
         <text name="s2-list-title" extra="true">
             <pos>0.06 0.13</pos>
             <size>0.42 0.05</size>
@@ -148,8 +152,8 @@
         <rating name="md_rating">
             <pos>0.54 0.63</pos>
             <size>0.12 0.026</size>
-            <filledPath>${themePath}/_inc/icons/filled_rating.svg</filledPath>
-            <unfilledPath>${themePath}/_inc/icons/unfilled_rating.svg</unfilledPath>
+            <filledPath>${themePath}/_inc/icons/s2/star.svg</filledPath>
+            <unfilledPath>${themePath}/_inc/icons/s2/star.svg</unfilledPath>
             <color>${accentColor}</color>
             <unfilledColor>${lineColor}</unfilledColor>
             <horizontalAlignment>left</horizontalAlignment>

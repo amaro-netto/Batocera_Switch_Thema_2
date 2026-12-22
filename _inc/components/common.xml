@@ -21,10 +21,14 @@
 
     <!-- ===== Elementos globais da tela ===== -->
     <view name="screen">
+        <!-- Controles conectados: no topo, à esquerda do relógio -->
         <controllerActivity name="controllerActivity">
-            <pos>0.04 0.915</pos>
-            <size>0.2 0.045</size>
-            <horizontalAlignment>left</horizontalAlignment>
+            <pos>0.5 0.06</pos>
+            <size>0.22 0.04</size>
+            <horizontalAlignment>right</horizontalAlignment>
+            <imagePath>${themePath}/_inc/icons/s2/controller.svg</imagePath>
+            <gunPath>${themePath}/_inc/icons/s2/gun.svg</gunPath>
+            <wheelPath>${themePath}/_inc/icons/s2/wheel.svg</wheelPath>
             <itemSpacing>0.006</itemSpacing>
             <color>${text2Color}</color>
             <activityColor>${accentColor}</activityColor>
@@ -141,12 +145,14 @@
         </image>
 
         <helpsystem name="help">
-            <origin>1 0.5</origin>
-            <pos>0.96 0.94</pos>
+            <!-- Alinhada à esquerda: a ajuda da lista de jogos é longa e,
+                 ancorada à direita, saía da tela no Batocera -->
+            <origin>0 0.5</origin>
+            <pos>0.04 0.94</pos>
             <textColor>${textColor}</textColor>
             <iconColor>${textColor}</iconColor>
             <fontPath>${themePath}/_inc/fonts/Nunito-SemiBold.ttf</fontPath>
-            <fontSize>0.026</fontSize>
+            <fontSize>0.023</fontSize>
         </helpsystem>
 
         <!-- Fundo de fanart/vídeo (opcional, só nas listas de jogos) -->
