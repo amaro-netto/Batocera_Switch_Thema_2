@@ -41,6 +41,7 @@
     <include>./_inc/views/home.xml</include>
     <include>./_inc/views/library.xml</include>
     <include>./_inc/views/details.xml</include>
+    <include>./_inc/views/classic.xml</include>
 
     <!-- Descrição do sistema (só existe para alguns sistemas; os demais ficam sem texto) -->
     <include ifSubset="system-description:yes">./_inc/systems/${system.theme}.xml</include>

@@ -61,6 +61,7 @@
         <s2.viewlibrary>Library</s2.viewlibrary>
         <s2.viewhero>Spotlight</s2.viewhero>
         <s2.viewfull>Full grid</s2.viewfull>
+        <s2.viewclassic>Classic</s2.viewclassic>
         <s2.viewdetails>Details</s2.viewdetails>
         <s2.games>games</s2.games>
         <s2.loading>Loading</s2.loading>
@@ -127,6 +128,7 @@
         <s2.viewlibrary>Biblioteca</s2.viewlibrary>
         <s2.viewhero>Destaque</s2.viewhero>
         <s2.viewfull>Grade cheia</s2.viewfull>
+        <s2.viewclassic>Clássica</s2.viewclassic>
         <s2.viewdetails>Detalhes</s2.viewdetails>
         <s2.games>jogos</s2.games>
         <s2.loading>Carregando</s2.loading>
@@ -193,6 +195,7 @@
         <s2.viewlibrary>Biblioteca</s2.viewlibrary>
         <s2.viewhero>Destacado</s2.viewhero>
         <s2.viewfull>Cuadrícula completa</s2.viewfull>
+        <s2.viewclassic>Clásica</s2.viewclassic>
         <s2.viewdetails>Detalles</s2.viewdetails>
         <s2.games>juegos</s2.games>
         <s2.loading>Cargando</s2.loading>
