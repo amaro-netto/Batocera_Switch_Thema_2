@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
  @project New Switch 2 · Tema para Batocera-EmulationStation
- @module Descrição do sistema "auto-allgames" (texto original do autor)
+ @module Descrição da coleção "auto-allgames" (texto original do autor)
  @author amaro-netto / Amaro Amarante da Silva Netto
  @company CTRL+3 · ctrl3.com.br (desenvolvedor da empresa)
  @contact contato@amaronetto.com.br
- @date 30/11/2026
+ @date 23/12/2026
  * Ficam resguardados os direitos morais do autor original (Lei 9.609/1998).
 -->
 <theme>
@@ -15,6 +15,11 @@
             <text>Every game from every system in one place.</text>
             <text lang="pt">Todos os jogos de todos os sistemas em um só lugar.</text>
             <text lang="es">Todos los juegos de todos los sistemas en un solo lugar.</text>
+        </text>
+        <text name="s2-sysinfo" extra="true">
+            <text>Collection</text>
+            <text lang="pt">Coleção</text>
+            <text lang="es">Colección</text>
         </text>
     </view>
 </theme>
