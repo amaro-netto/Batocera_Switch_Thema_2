@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ @project New Switch 2 · Tema para Batocera-EmulationStation
+ @module Descrição da coleção dinâmica "sonic" (extras/colecoes/sonic.xcc)
+ @author amaro-netto / Amaro Amarante da Silva Netto
+ @company CTRL+3 · ctrl3.com.br (desenvolvedor da empresa)
+ @contact contato@amaronetto.com.br
+ @date 23/12/2026
+ * Ficam resguardados os direitos morais do autor original (Lei 9.609/1998).
+-->
+<theme>
+    <formatVersion>7</formatVersion>
+    <view name="system">
+        <text name="s2-sysdesc" extra="true" ifSubset="system-description:yes">
+            <text>Every game with Sonic and his friends, from every console.</text>
+            <text lang="pt">Todos os jogos do Sonic e da turma dele, de todos os consoles.</text>
+            <text lang="es">Todos los juegos de Sonic y sus amigos, de todas las consolas.</text>
+        </text>
+        <text name="s2-sysinfo" extra="true">
+            <text>Collection</text>
+            <text lang="pt">Coleção</text>
+            <text lang="es">Colección</text>
+        </text>
+    </view>
+</theme>
