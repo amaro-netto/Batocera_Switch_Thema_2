@@ -8,7 +8,8 @@
  @date 23/12/2026
  * Ficam resguardados os direitos morais do autor original (Lei 9.609/1998).
 
-O nome do arquivo é a pasta do sistema no Batocera (/userdata/roms/<pasta>)
+O nome do arquivo é o nome de TEMA do sistema (campo "theme" do es_systems.yml;
+quase sempre igual à pasta em /userdata/roms, ex. exceção: gamecube -> gc)
 ou a pasta de tema da coleção (auto-favorites, auto-lastplayed...).
 Uso: python3 tools/gerar-descricoes.py   (não sobrescreve arquivos existentes; use --todos para sobrescrever)
 """
@@ -47,10 +48,10 @@ SISTEMAS = {
     "atarist": ("Atari's 16-bit computer from 1985. Built-in MIDI made it a studio favorite, and it had a great game library.",
                 "Computador de 16 bits da Atari de 1985. A porta MIDI embutida fez dele o queridinho dos estúdios, e tinha ótimos jogos.",
                 "Ordenador de 16 bits de Atari de 1985. Su MIDI integrado lo hizo favorito en los estudios, y tenía grandes juegos."),
-    "jaguar": ("Atari's last console, released in 1993 and marketed as the first 64-bit system.",
+    "atarijaguar": ("Atari's last console, released in 1993 and marketed as the first 64-bit system.",
                "Último console da Atari, lançado em 1993 e vendido como o primeiro sistema de 64 bits.",
                "Última consola de Atari, lanzada en 1993 y vendida como el primer sistema de 64 bits."),
-    "lynx": ("Atari's 1989 handheld with a backlit color screen, hardware sprite scaling and the option to play upside down for lefties.",
+    "atarilynx": ("Atari's 1989 handheld with a backlit color screen, hardware sprite scaling and the option to play upside down for lefties.",
              "Portátil da Atari de 1989 com tela colorida iluminada, zoom de sprites por hardware e opção de jogar de cabeça para baixo para canhotos.",
              "Portátil de Atari de 1989 con pantalla a color iluminada, escalado de sprites por hardware y modo invertido para zurdos."),
     "atomiswave": ("Sammy's 1999 arcade board based on Dreamcast hardware, home of many fighting games.",
@@ -74,7 +75,7 @@ SISTEMAS = {
     "cps3": ("Capcom's 1996 CD arcade board, with hand-drawn animation like Street Fighter III and JoJo's Bizarre Adventure.",
              "Placa de fliperama em CD da Capcom de 1996, com animação desenhada à mão como Street Fighter III e JoJo's Bizarre Adventure.",
              "Placa arcade en CD de Capcom de 1996, con animación dibujada a mano como Street Fighter III y JoJo's Bizarre Adventure."),
-    "dos": ("MS-DOS PC games from the 80s and 90s: adventures, shooters, strategy and the classics that defined PC gaming.",
+    "pc": ("MS-DOS PC games from the 80s and 90s: adventures, shooters, strategy and the classics that defined PC gaming.",
             "Jogos de PC do MS-DOS dos anos 80 e 90: aventuras, tiro, estratégia e os clássicos que definiram os jogos de computador.",
             "Juegos de PC de MS-DOS de los 80 y 90: aventuras, disparos, estrategia y los clásicos que definieron el juego en PC."),
     "fds": ("Famicom Disk System, the 1986 disk drive for the Japanese Famicom, where Zelda and Metroid first appeared.",
@@ -86,7 +87,7 @@ SISTEMAS = {
     "intellivision": ("Mattel's 1979 console, the Atari 2600's big rival, with a 16-button keypad controller and overlay cards.",
                       "Console da Mattel de 1979, grande rival do Atari 2600, com controle de teclado numérico e cartelas por jogo.",
                       "Consola de Mattel de 1979, gran rival del Atari 2600, con mando de teclado numérico y plantillas por juego."),
-    "laserdisc": ("Laserdisc arcade games like Dragon's Lair and Space Ace, with full cartoon animation from the 80s.",
+    "daphne": ("Laserdisc arcade games like Dragon's Lair and Space Ace, with full cartoon animation from the 80s.",
                   "Fliperamas em laserdisc como Dragon's Lair e Space Ace, com animação de desenho animado dos anos 80.",
                   "Arcades en laserdisc como Dragon's Lair y Space Ace, con animación de dibujos de los años 80."),
     "model2": ("Sega's 1993 3D arcade board: Daytona USA, Virtua Fighter 2, Sega Rally and The House of the Dead.",
@@ -113,10 +114,10 @@ SISTEMAS = {
     "ngpc": ("Neo Geo Pocket Color, SNK's 1999 handheld. Great fighting games and card games, and a joystick praised to this day.",
              "Neo Geo Pocket Color, o portátil da SNK de 1999. Ótimos jogos de luta e de cartas, e um joystick elogiado até hoje.",
              "Neo Geo Pocket Color, la portátil de SNK de 1999. Grandes juegos de lucha y de cartas, y un joystick elogiado hasta hoy."),
-    "o2em": ("Magnavox Odyssey 2, from 1978, sold in Brazil by Philips. It had a full keyboard built into the console.",
+    "odyssey2": ("Magnavox Odyssey 2, from 1978, sold in Brazil by Philips. It had a full keyboard built into the console.",
              "Magnavox Odyssey 2, de 1978, vendido no Brasil pela Philips como Odyssey. Tinha um teclado completo no próprio console.",
              "Magnavox Odyssey 2, de 1978, vendida en Europa como Philips Videopac. Tenía un teclado completo en la consola."),
-    "pcenginecd": ("The 1988 CD-ROM add-on for the PC Engine, the first CD system for a console, with CD audio and animated scenes.",
+    "pce-cd": ("The 1988 CD-ROM add-on for the PC Engine, the first CD system for a console, with CD audio and animated scenes.",
                    "O CD-ROM de 1988 do PC Engine, o primeiro leitor de CD para console, com música em CD e cenas animadas.",
                    "El CD-ROM de 1988 de PC Engine, el primer lector de CD para consola, con música en CD y escenas animadas."),
     "pcfx": ("NEC's 1994 32-bit console, the PC Engine's successor, focused on anime-style games and full-motion video.",
@@ -140,7 +141,7 @@ SISTEMAS = {
     "sega32x": ("Sega's 1994 add-on that plugged into the Mega Drive cartridge slot to add 32-bit power.",
                 "Acessório da Sega de 1994 que encaixava no slot de cartucho do Mega Drive para dar poder de 32 bits.",
                 "Accesorio de Sega de 1994 que se conectaba a la ranura de cartucho de la Mega Drive para darle potencia de 32 bits."),
-    "sg1000": ("Sega's first home console, released in Japan in 1983, the same day as Nintendo's Famicom.",
+    "sg-1000": ("Sega's first home console, released in Japan in 1983, the same day as Nintendo's Famicom.",
                "Primeiro console caseiro da Sega, lançado no Japão em 1983, no mesmo dia do Famicom da Nintendo.",
                "Primera consola doméstica de Sega, lanzada en Japón en 1983, el mismo día que la Famicom de Nintendo."),
     "supergrafx": ("NEC's 1989 upgraded PC Engine with double the graphics hardware. Only a handful of games were made for it.",
@@ -158,10 +159,10 @@ SISTEMAS = {
     "wiiu": ("Nintendo's 2012 console with the GamePad, a controller with its own touch screen for playing without the TV.",
              "Console da Nintendo de 2012 com o GamePad, um controle com tela de toque própria para jogar sem a TV.",
              "Consola de Nintendo de 2012 con el GamePad, un mando con pantalla táctil propia para jugar sin la TV."),
-    "wswan": ("Bandai's 1999 WonderSwan, designed by Gunpei Yokoi. It can be played vertically or horizontally.",
+    "wonderswan": ("Bandai's 1999 WonderSwan, designed by Gunpei Yokoi. It can be played vertically or horizontally.",
               "WonderSwan, o portátil da Bandai de 1999, criado por Gunpei Yokoi. Dá para jogar na vertical ou na horizontal.",
               "WonderSwan, la portátil de Bandai de 1999, creada por Gunpei Yokoi. Se puede jugar en vertical u horizontal."),
-    "wswanc": ("WonderSwan Color, from 2000, the color version of Bandai's handheld, with many Final Fantasy remakes in Japan.",
+    "wonderswancolor": ("WonderSwan Color, from 2000, the color version of Bandai's handheld, with many Final Fantasy remakes in Japan.",
                "WonderSwan Color, de 2000, a versão colorida do portátil da Bandai, com vários remakes de Final Fantasy no Japão.",
                "WonderSwan Color, de 2000, la versión a color de la portátil de Bandai, con varios remakes de Final Fantasy en Japón."),
     "x68000": ("Sharp's 1987 Japanese computer, famous for near-perfect arcade ports like Street Fighter II and Gradius.",
