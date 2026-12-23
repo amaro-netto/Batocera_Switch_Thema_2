@@ -2,7 +2,14 @@ New Switch 2 · Ícones dos blocos da tela inicial
 Autor: amaro-netto / Amaro Amarante da Silva Netto · CTRL+3 (Lei 9.609/1998)
 
 O tema procura o ícone em: _inc/logos/<nome>.png
-<nome> é a pasta de tema do sistema (o mesmo nome da pasta em /userdata/roms).
+<nome> é o nome de TEMA do sistema no Batocera. Quase sempre é igual à pasta
+em /userdata/roms, mas há exceções (pasta -> nome do ícone):
+  gamecube -> gc            imageviewer -> screenshots   dos -> pc
+  jaguar -> atarijaguar     jaguarcd -> atarijaguarcd    lynx -> atarilynx
+  pcenginecd -> pce-cd      sg1000 -> sg-1000            sc3000 -> sc-3000
+  wswan -> wonderswan       wswanc -> wonderswancolor    crvision -> creativision
+  oricatmos -> oric         zc210 -> zeldac
+Lista oficial: campo "theme" em es_systems.yml do batocera.linux.
 
 Formato recomendado: PNG quadrado 512x512.
 - Consoles: o ícone fica sobre um cartão escuro com cantos arredondados.

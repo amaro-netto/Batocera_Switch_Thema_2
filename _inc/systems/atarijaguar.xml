@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
  @project New Switch 2 · Tema para Batocera-EmulationStation
- @module Descrição do sistema "wswanc" (texto original do autor)
+ @module Descrição do sistema "atarijaguar" (texto original do autor)
  @author amaro-netto / Amaro Amarante da Silva Netto
  @company CTRL+3 · ctrl3.com.br (desenvolvedor da empresa)
  @contact contato@amaronetto.com.br
@@ -12,9 +12,9 @@
     <formatVersion>7</formatVersion>
     <view name="system">
         <text name="s2-sysdesc" extra="true" ifSubset="system-description:yes">
-            <text>WonderSwan Color, from 2000, the color version of Bandai's handheld, with many Final Fantasy remakes in Japan.</text>
-            <text lang="pt">WonderSwan Color, de 2000, a versão colorida do portátil da Bandai, com vários remakes de Final Fantasy no Japão.</text>
-            <text lang="es">WonderSwan Color, de 2000, la versión a color de la portátil de Bandai, con varios remakes de Final Fantasy en Japón.</text>
+            <text>Atari's last console, released in 1993 and marketed as the first 64-bit system.</text>
+            <text lang="pt">Último console da Atari, lançado em 1993 e vendido como o primeiro sistema de 64 bits.</text>
+            <text lang="es">Última consola de Atari, lanzada en 1993 y vendida como el primer sistema de 64 bits.</text>
         </text>
     </view>
 </theme>
