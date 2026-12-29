@@ -1,0 +1,16 @@
+COLEÇÕES DINÂMICAS QUE ACOMPANHAM O TEMA
+========================================
+mario.xcc, sonic.xcc e infantil.xcc são coleções dinâmicas do Batocera: cada
+palavra (separada por vírgula) procura no NOME do jogo, em todos os consoles.
+Jogo novo que bater com o filtro entra sozinho.
+
+Instalar (SSH no Batocera):
+  mkdir -p /userdata/system/configs/emulationstation/collections
+  cp /userdata/themes/*/extras/colecoes/*.xcc /userdata/system/configs/emulationstation/collections/
+Depois: START > Sair > Reiniciar EmulationStation e ative as coleções em
+START > Configurações de coleções > Coleções personalizadas.
+
+O tema já traz ícone e descrição para elas (collections.info na raiz do tema),
+então cada uma ganha um ícone próprio na tela inicial, em vez de ficar dentro
+de "Coleções". Para criar outra com ícone: arquivo <nome>.xcc + linha <nome>
+no collections.info + _inc/logos/<nome>.png + _inc/systems/<nome>.xml.

@@ -67,6 +67,18 @@ ICONES = {
         f'<path {st} d="M41 11v7h-7M7 37v-7h7"/>')),
     "custom-collections": ("COLEÇÕES", svg(
         f'<path {st} d="M5 13a3 3 0 0 1 3-3h10l4 5h18a3 3 0 0 1 3 3v19a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3Z"/><path {st} d="M5 21h38"/>')),
+    # Coleções dinâmicas que acompanham o tema (extras/colecoes/*.xcc). Desenhos próprios, sem logos oficiais.
+    "mario": ("MARIO", svg(
+        f'<path {st} d="M7 25C7 14 14.6 7 24 7s17 7 17 18Z"/><circle fill="#000" cx="24" cy="15" r="4"/>'
+        f'<circle fill="#000" cx="13.5" cy="20.5" r="3"/><circle fill="#000" cx="34.5" cy="20.5" r="3"/>'
+        f'<path {st} d="M15 25v8a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6v-8"/><path {st} d="M21 30v2M27 30v2"/>')),
+    "sonic": ("SONIC", svg(
+        f'<circle {st} cx="28" cy="24" r="12"/><circle {st} cx="28" cy="24" r="6.5"/>'
+        f'<path {st} d="M4 17h8M2 24h8M4 31h8"/>')),
+    "infantil": ("INFANTIL", svg(
+        f'<path {st} d="M24 5l5.6 11.4L42 18.2l-9 8.8 2.1 12.4L24 33.6l-11.1 5.8L15 27l-9-8.8 12.4-1.8Z"/>'
+        f'<circle fill="#000" cx="19.5" cy="23" r="2"/><circle fill="#000" cx="28.5" cy="23" r="2"/>'
+        f'<path {st} d="M20 28.5a5 5 0 0 0 8 0"/>')),
 }
 
 
